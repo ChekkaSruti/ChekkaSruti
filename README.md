@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hello, I'm Sruti
+<a href="https://www.linkedin.com/in/sruti-chekka/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-<!--
-**ChekkaSruti/ChekkaSruti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Objective
 
-Here are some ideas to get you started:
+My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+| Skill                                         | Associated Project         |
+|-----------------------------------------------|----------------------------|
+| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
+| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
+| Security Automation with Shuffle SOAR         | SOC Automation Lab|
+| Incident Response Planning and Execution      | SOC Automation Lab|
+| Case Management with TheHive                  | SOC Automation Lab|
+| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+
+## Tools
+
+- NMAP
+- Wireshark
+- Kali Linux
+- Metaploit
+- Nessus
+- Splunk
+- Burpsuite
+- Virtual Box
+
+## Certifications
+<div>
+Executive Certificate Program In Cyber Security, Indian Insitute of Technology, Kanpur 
+</div>
+
+## Projects
+- Detection Lab
+- SOC Automation Project
