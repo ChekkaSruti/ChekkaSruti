@@ -5,18 +5,7 @@
 
 My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field.
 
-## Skills
-
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
-| Security Automation with Shuffle SOAR         | SOC Automation Lab|
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Case Management with TheHive                  | SOC Automation Lab|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
-
-## Tools
+## Tools and Skills
 
 - NMAP
 - Wireshark
@@ -27,11 +16,15 @@ My journey in computer science has led me to develop a passion for cybersecurity
 - Burpsuite
 - Virtual Box
 
+## Projects
+
+- [Implementing-and-Managing-Active-Directory-in-Windows-Server](https://github.com/ChekkaSruti/Implementing-and-Managing-Active-Directory-in-Windows-Server)
+- [Conducting Vulnerability Assessment and Penetration Testing on a Simulated Web Application Environment](https://github.com/ChekkaSruti/VAPT-on-Simulated-Web-Application)
+- [Uncovering Digital Information for Security Analysis Using Footprinting, Reconnaissance, and Scanning](https://github.com/ChekkaSruti/Footprinting-Reconnaissance-and-Scanning)
+- [Exploiting-Android-with-Metasploit](https://github.com/ChekkaSruti/Exploiting-Android-with-Metasploit)
+
 ## Certifications
 <div>
 Executive Certificate Program In Cyber Security, Indian Insitute of Technology, Kanpur 
 </div>
 
-## Projects
-- Detection Lab
-- SOC Automation Project
